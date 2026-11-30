@@ -1,0 +1,26 @@
+@import url(./reset.css);
+
+
+
+
+.header-title{
+    padding: 20px;
+    display: flex;
+    gap: 15px;
+    background-color: rgb(134, 32, 32);
+    border-bottom: 5px;
+    justify-content: center;
+}
+
+
+.table-filmes{
+    width: 100%;
+    border:8px solid;
+    border-color: rgb(184, 185, 185);
+    background-color: rgb(78, 80, 83);
+    border-collapse: collapse;
+}
+
+.table-filmes td{
+    border: 1px solid;
+}
