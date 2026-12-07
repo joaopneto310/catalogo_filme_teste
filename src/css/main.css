@@ -47,7 +47,7 @@
     color: #D99B26;
 }
 
-/* --- DISTRIBUIÇÃO DE LARGURA DAS 6 COLUNAS (Soma = 100%) --- */
+
 
 /* 1. Coluna Cartaz*/
 .table-filmes th:nth-child(1),
@@ -110,4 +110,146 @@
     max-width: 380px;
     height: 170px;
     border-radius: 4px;
+}
+
+
+/* Garante que o container principal ocupe 100% da tela */
+.main-content {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.filme-lancamento {
+    width: 100%; /* Faz a tabela ir do início ao fim */
+    table-layout: fixed;
+    border: 8px solid #dbd6d7;
+    background-color: #F8F9FA;
+    border-collapse: collapse;
+   
+}
+
+.filme-lancamento th,
+.filme-lancamento td {
+    
+    padding: 16px;
+    vertical-align: middle;
+    text-align: center;
+}
+
+/* Título "Em Breve" ocupando toda a faixa superior */
+.filme-lancamento__title {
+    width: 100%;
+    background-color: #f0f0f0;
+    font-size: 1.6rem;
+    font-weight: bold;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Cabeçalho das 3 colunas */
+.table-lancamento__cabecalho {
+    font-weight: bold;
+   
+    color: #D99B26;
+}
+
+/* Distribuição das 3 colunas somando exatos 100% */
+.filme-lancamento th:nth-child(1),
+.filme-lancamento td:nth-child(1) {
+    width: 35%;
+}
+
+.filme-lancamento th:nth-child(2),
+.filme-lancamento td:nth-child(2) {
+    width: 50%;
+}
+
+.filme-lancamento th:nth-child(3),
+.filme-lancamento td:nth-child(3) {
+    width: 15%;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* Cartaz */
+.filme-lancamento td:nth-child(1) h2 {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+}
+
+.filme-lancamento td img {
+    width: 220px;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 0 15px 4px rgba(0, 0, 0, 0.6);
+}
+
+/* Trailer */
+.filme-lancamento td iframe {
+    width: 100%;
+    max-width: 520px;
+    height: 290px;
+    border-radius: 4px;
+}
+
+/* Easter Egg - Broche do Tordo */
+.easter-egg-tordo {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+#btn-tordo {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    opacity: 0.35;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    padding: 0;
+}
+
+#btn-tordo:hover {
+    opacity: 1;
+    transform: scale(1.15);
+}
+
+#btn-tordo img {
+    width: 48px;
+    height: auto;
+    border-radius: 50%;
+}
+
+#btn-tordo.tocando {
+    opacity: 1;
+    filter: drop-shadow(0 0 10px #ffaa00);
+    animation: pulsar 1.5s infinite;
+}
+
+@keyframes pulsar {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+    100% { transform: scale(1); }
+}
+
+.mensagem-oculta {
+    display: none;
+    background-color: #1a1a1a;
+    color: #ffcc00;
+    border: 1px solid #ffaa00;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-bottom: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.mensagem-visivel {
+    display: block;
 }
