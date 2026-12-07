@@ -1,89 +1,68 @@
-# 🎬 Catálogo de Filmes 2026
+# 🎬 Catálogo de Filmes — Universo Jogos Vorazes
 
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![Status](https://shields.io)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Status](https://img.shields.io/badge/Status-Concluído-brightgreen?style=for-the-badge)
 
 ## 👨‍💻 Sobre o Projeto
 
-Este projeto foi desenvolvido como parte da minha jornada prática de aprendizado em desenvolvimento web front-end no curso de **Desenvolvimento de Sistemas**. 
+Este projeto foi criado por **João** como parte dos estudos em desenvolvimento web no curso de **Desenvolvimento de Sistemas**.
 
-Meu objetivo aqui foi ir além de uma página estática simples: busquei construir uma interface estruturada para organizar dados complexos e elementos multimídia de forma limpa, responsiva e acessível, aplicando na prática os padrões exigidos no mercado.
-
----
-
-## 📋 O que o Projeto Faz
-
-A aplicação apresenta uma curadoria dos principais lançamentos cinematográficos de novembro e dezembro de 2026 (*Godzilla Minus Zero*, *Ebenezer e os Fantasmas do Natal*, *Jogos Vorazes: Amanhecer na Colheita* e *Vingadores: Doutor Destino*), reunindo em um só lugar:
-
-* **Cartazes ilustrativos** e **sinopses completas**.
-* **Elenco principal** organizado em listas estruturadas.
-* **Trailers** incorporados para visualização direta na página.
-* **Datas de estreia** e **período em cartaz**.
-* **Player de áudio nativo** com a narração da sinopse de cada produção.
+A ideia foi construir um catálogo temático, organizado e fácil de navegar reunindo os filmes da saga **Jogos Vorazes**. Aqui, coloquei em prática como estruturar informações variadas — como textos, imagens, vídeos e áudios — de um jeito limpo, interativo e acessível.
 
 ---
 
-## 🛠️ Tecnologias e Tomada de Decisão
+## 📋 O que você encontra no catálogo
 
-* **HTML5**
-* **CSS3**
+A página é dividida entre os filmes já lançados (*Jogos Vorazes*, *Em Chamas* e *A Cantiga dos Pássaros e das Serpentes*) e uma seção especial **"Em Breve"** dedicada ao lançamento *Jogos Vorazes: Amanhecer na Colheita* (novembro de 2026). Para cada produção, o usuário tem acesso a:
 
-### Por que optei por HTML5 e CSS3 puros?
-Decidi construir este projeto **sem depender de frameworks ou bibliotecas externas**. Acredito que dominar os fundamentos nativos da web é essencial antes de abstrair código com ferramentas avançadas. Essa escolha técnica garante:
-1. **Domínio total da base:** Compreensão real de como o navegador renderiza tabelas, mídias e estilos.
-2. **Performance e leveza:** Carregamento instantâneo, sem arquivos de terceiros desnecessários.
-3. **Código limpo e manutenível:** Controle direto sobre a semântica e a estilização.
+- **Cartazes** e **sinopses** completas.
+- **Elenco principal** com os respectivos personagens.
+- **Trailers oficiais** incorporados do YouTube para assistir direto na página.
+- **Datas de lançamento** e período de exibição nos cinemas.
+- **Áudio resenha** com player nativo para ouvir no próprio navegador.
+- **Easter Egg interativo:** Um botão secreto com o **Broche do Tordo** que toca a música tema *"The Hanging Tree"* e exibe uma mensagem oculta ao ser clicado.
 
 ---
 
-## ♿ Boas Práticas: HTML Semântico e Acessibilidade (`aria-label`)
+## 🛠️ Tecnologias Utilizadas
 
-Durante o desenvolvimento, priorizei a qualidade estrutural do código pensando tanto em motores de busca (SEO) quanto na experiência de usuários que dependem de tecnologias assistivas:
+- **HTML5** (estruturação semântica e tabelas de dados)
+- **CSS3** (estilização e layout)
+- **JavaScript** (manipulação do DOM e controle de áudio do *easter egg*)
 
-* **HTML Semântico:** Evitei o uso excessivo de `<div>` genéricas, empregando tags com significado real para o navegador — como cabeçalhos, seções temáticas, listas (`<ul>`, `<li>`), reprodutores nativos (`<audio>`) e tabelas estruturadas (`<table>`, `<thead>`, `<tbody>`, `<th>`, `<td>`) usadas exclusivamente para dados tabulares.
-* **Acessibilidade com `aria-label`:** Além de preencher os textos alternativos (`alt`) nas imagens dos cartazes, utilizei o atributo **`aria-label`** para dar contexto claro a leitores de tela. Isso permite que usuários com deficiência visual identifiquem facilmente a qual filme pertence cada player de narração em áudio e diferenciem as seções de *Filmes em destaque* e *Lançamento especial*.
+### Por que desenvolver sem frameworks?
+Escolhi construir este projeto **utilizando apenas tecnologias nativas da web**, sem bibliotecas externas. Dominar a base é essencial antes de partir para ferramentas mais complexas, garantindo:
+1. **Domínio dos fundamentos:** Entender na prática como o navegador organiza tabelas, iframes, mídias e eventos de clique.
+2. **Carregamento leve e rápido:** Sem arquivos pesados extras, a página abre de forma instantânea.
+3. **Código limpo e organizado:** Estrutura clara e fácil de manter.
+
+---
+
+## ♿ Organização e Boas Práticas
+
+Durante a criação do site, houve um cuidado especial para manter o código bem estruturado:
+
+- **HTML Semântico:** Uso consciente das tags adequadas para cada função — como `<main>`, `<header>`, players nativos (`<audio>`), botões interativos (`<button>`) e tabelas estruturadas (`<table>`, `<thead>`, `<tbody>`, `<th>`, `<td>`) usadas especificamente para organizar os dados dos filmes.
+- **SEO e Metadados:** Configuração de idioma (`lang="pt-BR"`) e meta tags de descrição para melhor indexação nos motores de busca.
 
 ---
 
 ## 📁 Estrutura de Pastas
 
 ```text
-📦 catalogo-filmes-2026
- ┣ 📂 audios
- ┃ ┣ 📜 ebenezer.mp3
- ┃ ┣ 📜 godzilla.mp3
- ┃ ┣ 📜 jogos-vorazes.mp3
- ┃ ┗ 📜 vingadores.mp3
+📦 catalogo_filme_teste
+ ┣ 📂 src
+ ┃ ┣ 📂 audio
+ ┃ ┃ ┣ 📜 audio1.mp3
+ ┃ ┃ ┣ 📜 audio2.mp3
+ ┃ ┃ ┣ 📜 audio3.mp3
+ ┃ ┃ ┗ 📜 musica.mp3
+ ┃ ┣ 📂 css
+ ┃ ┃ ┗ 📜 main.css
+ ┃ ┗ 📂 img
+ ┃   ┗ 📜 tordo.png
  ┣ 📜 index.html
- ┣ 📜 style.css
+ ┣ 📜 package.json
  ┗ 📜 README.md
-```
-
----
-
-## 🚀 Como Executar Localmente
-
-1. **Clone o repositório:**
-   ```bash
-   git clone https://github.com
-   ```
-
-2. **Acesse a pasta do projeto:**
-   ```bash
-   cd catalogo-filmes-2026
-   ```
-
-3. **Abra no navegador:**
-   * Dê um duplo clique no arquivo `index.html`, ou
-   * Abra a pasta no **VS Code**, clique com o botão direito em `index.html` e selecione **"Open with Live Server"**.
-
----
-
-## 📬 Contato
-
-Estou em busca de oportunidades para aplicar e expandir meus conhecimentos em desenvolvimento web. Vamos conversar!
-
-* **LinkedIn:** [Seu Nome](https://linkedin.com)
-* **GitHub:** [@seu-usuario](https://github.com)
-* **E-mail:** seu.email@exemplo.com
