@@ -6,26 +6,28 @@
 .header-title{
     padding: 20px;
     display: flex;
-    gap: 15px;
+    gap: 20px;
     background-color:#8B1E24;
-    border-bottom: 5px solid;
+    border-bottom: 10px solid;
     justify-content: center;
     color: white;
+    border:  #F8F9FA;
 }
 
 
 .table-filmes{
     width: 100%;
     table-layout: fixed;
-    border:8px solid;
-    border-color: rgb(184, 185, 185);
-    background-color: rgb(255, 255, 255);
+    border:8px  solid;
+    border-color:#dbd6d7;
+    background-color: #F8F9FA;
     border-collapse: collapse;
+
 }
 
 .table-filmes th,
 .table-filmes td{
-    border: 1px solid;
+   border: 1px solid; 
     padding: 12px;
     vertical-align: middle;
     text-align: center;
@@ -39,9 +41,9 @@
 
 
 .table-filmes__cabecalho{
-    background-color: #645959;
+
     font-weight: bold;
-    #8B1E24
+    background: #8B1E24;
     color: #D99B26;
 }
 
