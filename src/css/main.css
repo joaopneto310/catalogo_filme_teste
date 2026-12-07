@@ -7,20 +7,105 @@
     padding: 20px;
     display: flex;
     gap: 15px;
-    background-color: rgb(134, 32, 32);
-    border-bottom: 5px;
+    background-color:#8B1E24;
+    border-bottom: 5px solid;
     justify-content: center;
+    color: white;
 }
 
 
 .table-filmes{
     width: 100%;
+    table-layout: fixed;
     border:8px solid;
     border-color: rgb(184, 185, 185);
     background-color: rgb(255, 255, 255);
     border-collapse: collapse;
 }
 
+.table-filmes th,
 .table-filmes td{
     border: 1px solid;
+    padding: 12px;
+    vertical-align: middle;
+    text-align: center;
+    
+}
+
+.table-filmes__title{
+    background-color: #f0f0f0;
+    font-size: 1.4rem;
+}
+
+
+.table-filmes__cabecalho{
+    background-color: #645959;
+    font-weight: bold;
+    #8B1E24
+    color: #D99B26;
+}
+
+/* --- DISTRIBUIÇÃO DE LARGURA DAS 6 COLUNAS (Soma = 100%) --- */
+
+/* 1. Coluna Cartaz*/
+.table-filmes th:nth-child(1),
+.table-filmes td:nth-child(1){
+    width: 16%;
+}
+
+/* 2. Coluna sinopse*/
+.table-filmes th:nth-child(2),
+.table-filmes td:nth-child(2){
+    width: 22%;
+    text-align: justify;
+    line-height: 1.4;
+}
+
+/* 3 coluna trailer */
+.table-filmes th:nth-child(3),
+.table-filmes td:nth-child(3){
+    width: 30%;
+}
+
+/* 4. Coluna data de lançamento */
+.table-filmes th:nth-child(4),
+.table-filmes td:nth-child(4){
+    width: 9%;
+}
+
+/* 5. Coluna data de lançamentto */
+.table-filmes th:nth-child(5),
+.table-filmes td:nth-child(5){
+    width: 9%;
+}
+
+
+/* 6. Coluna elenco principal */
+.table-filmes th:nth-child(6),
+.table-filmes td:nth-child(6){
+    width: 14%;
+}
+
+
+.table-filmes td:nth-child(1) h2{
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+
+.table-filmes td img{
+    width: 180px;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 0 15px 4px rgba(0, 0, 0, 0.6);
+}
+
+.table-filmes td iframe{
+    width: 100%;
+    max-width: 380px;
+    height: 170px;
+    border-radius: 4px;
 }
